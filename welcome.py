@@ -34,3 +34,7 @@ import math
 print(pi)
 print(sys .version)
 print(math.sqrt(16))
+
+print(math.hypot(17, 17))
+print(math.hypot(17, 17, 17))
+
