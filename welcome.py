@@ -1,7 +1,7 @@
 print('welcome to python !!!!!!!' )
 
 print('Hello, world!') 
-
+git
 print('PER SCHOLAS')
 
 print(12, 24, -2, sep=':')
@@ -30,3 +30,7 @@ print("Phone number is ", ph)
 from math import pi
 import sys
 import math
+
+print(pi)
+print(sys .version)
+print(math.sqrt(16))
