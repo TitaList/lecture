@@ -1,0 +1,12 @@
+print('Hello, world!') 
+
+print('PER SCHOLAS')
+
+print(12, 24, -2, sep=':')
+
+print("Per Scholas is Unlocking Potential and Changing the Face of Tech")
+print(10+90)
+print(300.5+0.5)
+print(12, 24, -2, sep=':')
+print('but', 'not', 'including', sep='**')
+print('but', 'not', 'including', sep='')
